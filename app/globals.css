@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  /* Tricous Signature Pink Palette */
+  --color-tricous-pink: #FFD1DC;    /* Soft Light Pink (Primary) */
+  --color-tricous-dark: #4A2C2C;    /* Deep Berry Brown (For Text/Contrast) */
+  --color-cream: #FFF5F7;           /* Very Light Blush (Background) */
+  --color-accent-pink: #F48FB1;     /* Vibrant Pink (Accents/Buttons) */
+  --color-gold: #D4AF37;            /* Premium Gold for details */
+
+  /* Fonts: Reusing Playfair for that luxury aesthetic */
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+/* Updated Default Styles for Tricous */
+:root {
+  --background: var(--color-cream);
+  --foreground: var(--color-tricous-dark);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Selection color update */
+::selection {
+  background-color: var(--color-tricous-pink);
+  color: var(--color-tricous-dark);
+}
